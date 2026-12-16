@@ -49,7 +49,7 @@ getgenv().Config = {
 	},
 	["Party"] = {
 		["Auto Join Server"] = true,
-		["Host Name"] = "aomom2583",
+		["Host Name"] = "gggoodgam2",
 		["Leave if Party Leaves"] = true,
 		["Auto Party"] = true,
 		["Mode"] = "Member",
