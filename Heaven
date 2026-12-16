@@ -1,0 +1,262 @@
+getgenv().Config = {
+	["Misc"] = {
+		["Redeem Code"] = true
+	},
+	["Routine"] = {
+		["Breaks"] = {
+			["Challenges"] = false,
+			["Daily Challenge"] = false,
+			["Blood Moon"] = false
+		}
+	},
+	["Game Finished"] = {
+		["Auto Next"] = true
+	},
+	["Dungeon Run Joiner"] = {
+		["Buy Prioritize"] = {
+			["Solar Cleaver"] = 29,
+			["Ninja Belt"] = 11,
+			["Elf Bow"] = 14,
+			["Mask of Riches"] = 26,
+			["Sword"] = 13,
+			["Axe"] = 5,
+			["Mage Coat"] = 10,
+			["Golden Fishhook"] = 16,
+			["Golden Branch"] = 7,
+			["Magic Tome"] = 19,
+			["Dagger"] = 2,
+			["Glacial Axe"] = 15,
+			["Sylvanthorn"] = 31,
+			["Bow"] = 1,
+			["Philosopher's Stone"] = 27,
+			["Treasure Chest"] = 4,
+			["Golden Mushroom"] = 17,
+			["Shimmering Moon Fragment"] = 28,
+			["Speedy Boots"] = 21,
+			["Headsplitter"] = 18,
+			["Stormbringer"] = 30,
+			["Scimitar"] = 20,
+			["Ice Dagger"] = 8,
+			["Archmage's Hat"] = 22,
+			["Aureus Maul"] = 23,
+			["Reaper Scythe"] = 12,
+			["Longbow"] = 9,
+			["Nimble Cloak"] = 3,
+			["Genie Lamp"] = 25,
+			["Fishhook"] = 6,
+			["Celestial Blade"] = 24
+		}
+	},
+	["Party"] = {
+		["Auto Join Server"] = true,
+		["Host Name"] = "aomom2583",
+		["Leave if Party Leaves"] = true,
+		["Auto Party"] = true,
+		["Mode"] = "Member",
+		["Server ID"] = "CFFW-F2AF"
+	},
+	["Auto Play"] = {
+		["Auto Upgrade"] = {
+			["Upgrade Order"] = {
+				["1"] = 3,
+				["3"] = 4,
+				["2"] = 5,
+				["5"] = 1,
+				["4"] = 2
+			},
+			["Upgrade Limit"] = {
+				["1"] = 1,
+				["6"] = 10,
+				["3"] = 2,
+				["2"] = 2
+			},
+			["Enable"] = true,
+			["Focus on Farm"] = true,
+			["Upgrade Method"] = "Customize upgrade order (Set below)"
+		},
+		["Replace Units That Die"] = true,
+		["Enable"] = true,
+		["Skip Unprofitable Farms"] = true
+	},
+	["Performance"] = {
+		["Boost FPS"] = true
+	},
+	["Gameplay"] = {
+		["Auto Leave"] = {
+			["Disable Emergency Leave"] = true
+		},
+		["Unit Mechanic"] = {
+			["Enlightened (Nirvana)"] = {
+				["Auto Scythe Form"] = true
+			},
+			["Sky God (Rumble)"] = {
+				["Auto Summon Storm Ark"] = true
+			},
+			["Commander"] = {
+				["Auto Buff Rotation"] = true
+			},
+			["Windsong"] = {
+				["Auto Buff Rotation"] = true
+			},
+			["Shadow Sorcerer (Ritual)"] = {
+				["Auto Ritual"] = true,
+				["Auto Adaptation"] = true,
+				["Adaptation Priority"] = {
+					["Adapted Slash (Always Crit)"] = 1,
+					["Heavenly Force (Knockback)"] = 3,
+					["Divine Wings (Hits Flying)"] = 2
+				},
+				["Auto Switch Mode"] = true
+			},
+			["Trickster (Release)"] = {
+				["Auto Ability Rotation"] = true
+			},
+			["Elfy (Sylph)"] = {
+				["Auto Buff Rotation"] = true
+			},
+			["Explosion Mage"] = {
+				["Auto Set Explosion Target"] = true,
+				["Target Mode"] = "Most Enemies"
+			},
+			["Snow Reaper (Final)"] = {
+				["Start Gauge"] = 75,
+				["Auto Gale of the Moon"] = true
+			}
+		},
+		["Auto Vote Start"] = true,
+		["Auto Modifier"] = {
+			["Prioritize"] = {
+				["[Inferno] Phoenix"] = 32,
+				["[Blizzard] Frostbite"] = 34,
+				["Enemy Health III"] = 25,
+				["[Rainy] Mud"] = 35,
+				["Random Curses I"] = 22,
+				["[Flooded] Tsunami"] = 31,
+				["[Windy] Cyclone"] = 35,
+				["Attack III"] = 36,
+				["Enemy Speed II"] = 29,
+				["Range I"] = 37,
+				["Resistant Enemies II"] = 17,
+				["Active Cooldown III"] = 6,
+				["[Stormy] Thunderhead"] = 30,
+				["Cooldown II"] = 8,
+				["[Starfall] Doomsday"] = 32,
+				["Enemy Shield I"] = 16,
+				["[Starfall] Stardust"] = 33,
+				["[Stormy] Conductor"] = 34,
+				["[Stormy] Eye of the Storm"] = 33,
+				["[Flooded] Low Tide"] = 35,
+				["[Blizzard] Ice Breaker"] = 32,
+				["Active Cooldown I"] = 4,
+				["Range II"] = 38,
+				["Enemy Shield II"] = 17,
+				["Random Curses III"] = 24,
+				["[Magical] Mana Surge"] = 30,
+				["Enemy Health II"] = 26,
+				["Boss Damage I"] = 10,
+				["[Inferno] Heatwave"] = 33,
+				["Double Attack"] = 40,
+				["[Sandstorm] Sandblast"] = 30,
+				["[Blizzard] Permafrost"] = 31,
+				["[Stormy] Lightning Rod"] = 32,
+				["Enemy Shield III"] = 18,
+				["Plated Enemies III"] = 18,
+				["[Starfall] Cosmic Rays"] = 35,
+				["Enemy Health I"] = 27,
+				["[Windy] Crosswind"] = 35,
+				["Boss Damage III"] = 12,
+				["[Windy] Kite Strings"] = 32,
+				["Explosive Deaths I"] = 19,
+				["[Starfall] Wishing Star"] = 34,
+				["Attack II"] = 35,
+				["[Flooded] Rising Tide"] = 34,
+				["Yen II"] = 2,
+				["Resistant Enemies I"] = 16,
+				["[Sandstorm] Haboob"] = 32,
+				["[Flooded] Tidal Surge"] = 32,
+				["Plated Enemies I"] = 16,
+				["Random Curses II"] = 23,
+				["Plated Enemies II"] = 17,
+				["New Path"] = 41,
+				["Range III"] = 39,
+				["Cooldown I"] = 7,
+				["[Blizzard] Hailstorm"] = 33,
+				["Explosive Deaths III"] = 21,
+				["[Windy] Grounded"] = 33,
+				["[Rainy] Rain Barrel"] = 34,
+				["Attack I"] = 34,
+				["[Stormy] Supercell"] = 35,
+				["Explosive Deaths II"] = 20,
+				["[Starfall] Starforged"] = 31,
+				["[Rainy] Torrent"] = 33,
+				["Yen III"] = 3,
+				["[Inferno] Scorch"] = 31,
+				["[Magical] Leyline"] = 32,
+				["Enemy Speed III"] = 28,
+				["Enemy Speed I"] = 30,
+				["[Sandstorm] Buried Treasure"] = 35,
+				["Active Cooldown II"] = 5,
+				["[Flooded] Salvage"] = 33,
+				["Spellproof Enemies III"] = 18,
+				["[Inferno] Cinders"] = 35,
+				["Boss Damage II"] = 11,
+				["Enemy Regen I"] = 33,
+				["Yen I"] = 1,
+				["Spellproof Enemies II"] = 17,
+				["[Magical] Mana Shield"] = 31,
+				["Random Blessings II"] = 14,
+				["[Stormy] Squall"] = 31,
+				["[Sandstorm] Sand Armor"] = 31,
+				["[Sandstorm] Dust Devil"] = 33,
+				["Random Blessings I"] = 13,
+				["[Inferno] Firebreak"] = 34,
+				["[Blizzard] Whiteout"] = 30,
+				["[Windy] Gale"] = 34,
+				["Spellproof Enemies I"] = 16,
+				["[Blizzard] Bonfire"] = 35,
+				["[Magical] Arcane Storm"] = 35,
+				["[Sandstorm] Clear Skies"] = 34,
+				["[Magical] Dispel"] = 33,
+				["Cooldown III"] = 9,
+				["Enemy Regen II"] = 32,
+				["[Rainy] Flash Flood"] = 35,
+				["Enemy Regen III"] = 31,
+				["Random Blessings III"] = 15,
+				["[Rainy] Washout"] = 32,
+				["[Magical] Arcane Ward"] = 34,
+				["Resistant Enemies III"] = 18
+			}
+		}
+	},
+	["Shop"] = {
+		["Stadium Shop"] = {
+			["Enable"] = true,
+			["Item"] = {
+				["Air Cannon"] = true,
+				["Max Health"] = true,
+				["Concrete Wall"] = true,
+				["Pumpkin Mine"] = true,
+				["Candy Bucket"] = true,
+				["Texture Gum"] = true,
+				["Gummy Ball"] = true,
+				["Sniper Tower"] = true,
+				["Crusader Decoy"] = true,
+				["Fortune Teacup"] = true
+			}
+		}
+	},
+	["Heaven's Stadium"] = {
+		["Auto Place Defenses"] = true,
+		["Defenses to Place"] = {
+			["Air Cannon"] = true,
+			["Gummy Ball"] = true,
+			["Pumpkin Mine"] = true,
+			["Crusader Decoy"] = true,
+			["Sniper Tower"] = true
+		},
+		["Move at Zombies"] = 8,
+		["Hordes Turned On"] = true,
+		["Auto Place Walls"] = true,
+		["Auto Equip Best Charms"] = true
+	}
+}
