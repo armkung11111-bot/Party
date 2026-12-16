@@ -20,8 +20,8 @@ getgenv().Config = {
 			["Mask of Riches"] = 26,
 			["Sword"] = 13,
 			["Axe"] = 5,
-			["Mage Coat"] = 10,
 			["Golden Fishhook"] = 16,
+			["Fishhook"] = 6,
 			["Golden Branch"] = 7,
 			["Magic Tome"] = 19,
 			["Dagger"] = 2,
@@ -43,40 +43,34 @@ getgenv().Config = {
 			["Longbow"] = 9,
 			["Nimble Cloak"] = 3,
 			["Genie Lamp"] = 25,
-			["Fishhook"] = 6,
+			["Mage Coat"] = 10,
 			["Celestial Blade"] = 24
 		}
 	},
 	["Party"] = {
 		["Auto Join Server"] = true,
-		["Host Name"] = "gggoodgam2",
+		["Host Name"] = "Auren99Hz ",
 		["Leave if Party Leaves"] = true,
 		["Auto Party"] = true,
 		["Mode"] = "Member",
 		["Server ID"] = "CFFW-F2AF"
 	},
 	["Auto Play"] = {
-		["Auto Upgrade"] = {
-			["Upgrade Order"] = {
-				["1"] = 3,
-				["3"] = 4,
-				["2"] = 5,
-				["5"] = 1,
-				["4"] = 2
-			},
-			["Upgrade Limit"] = {
-				["1"] = 1,
-				["6"] = 10,
-				["3"] = 2,
-				["2"] = 2
-			},
-			["Enable"] = true,
-			["Focus on Farm"] = true,
-			["Upgrade Method"] = "Customize upgrade order (Set below)"
-		},
+		["Skip Unprofitable Farms"] = true,
 		["Replace Units That Die"] = true,
 		["Enable"] = true,
-		["Skip Unprofitable Farms"] = true
+		["Auto Upgrade"] = {
+			["Upgrade Order"] = {
+				["5"] = 6,
+				["4"] = 1,
+				["1"] = 4
+			},
+			["Upgrade Method"] = "Customize upgrade order (Set below)",
+			["Enable"] = true,
+			["Focus on Farm"] = true,
+			["Upgrade Limit"] = {
+				["2"] = 2
+		}
 	},
 	["Performance"] = {
 		["Boost FPS"] = true
@@ -85,45 +79,6 @@ getgenv().Config = {
 		["Auto Leave"] = {
 			["Disable Emergency Leave"] = true
 		},
-		["Unit Mechanic"] = {
-			["Enlightened (Nirvana)"] = {
-				["Auto Scythe Form"] = true
-			},
-			["Sky God (Rumble)"] = {
-				["Auto Summon Storm Ark"] = true
-			},
-			["Commander"] = {
-				["Auto Buff Rotation"] = true
-			},
-			["Windsong"] = {
-				["Auto Buff Rotation"] = true
-			},
-			["Shadow Sorcerer (Ritual)"] = {
-				["Auto Ritual"] = true,
-				["Auto Adaptation"] = true,
-				["Adaptation Priority"] = {
-					["Adapted Slash (Always Crit)"] = 1,
-					["Heavenly Force (Knockback)"] = 3,
-					["Divine Wings (Hits Flying)"] = 2
-				},
-				["Auto Switch Mode"] = true
-			},
-			["Trickster (Release)"] = {
-				["Auto Ability Rotation"] = true
-			},
-			["Elfy (Sylph)"] = {
-				["Auto Buff Rotation"] = true
-			},
-			["Explosion Mage"] = {
-				["Auto Set Explosion Target"] = true,
-				["Target Mode"] = "Most Enemies"
-			},
-			["Snow Reaper (Final)"] = {
-				["Start Gauge"] = 75,
-				["Auto Gale of the Moon"] = true
-			}
-		},
-		["Auto Vote Start"] = true,
 		["Auto Modifier"] = {
 			["Prioritize"] = {
 				["[Inferno] Phoenix"] = 32,
@@ -135,7 +90,7 @@ getgenv().Config = {
 				["[Windy] Cyclone"] = 35,
 				["Attack III"] = 36,
 				["Enemy Speed II"] = 29,
-				["Range I"] = 37,
+				["Range III"] = 39,
 				["Resistant Enemies II"] = 17,
 				["Active Cooldown III"] = 6,
 				["[Stormy] Thunderhead"] = 30,
@@ -152,7 +107,7 @@ getgenv().Config = {
 				["Enemy Shield II"] = 17,
 				["Random Curses III"] = 24,
 				["[Magical] Mana Surge"] = 30,
-				["Enemy Health II"] = 26,
+				["[Sandstorm] Clear Skies"] = 34,
 				["Boss Damage I"] = 10,
 				["[Inferno] Heatwave"] = 33,
 				["Double Attack"] = 40,
@@ -160,12 +115,12 @@ getgenv().Config = {
 				["[Blizzard] Permafrost"] = 31,
 				["[Stormy] Lightning Rod"] = 32,
 				["Enemy Shield III"] = 18,
-				["Plated Enemies III"] = 18,
+				["[Windy] Kite Strings"] = 32,
 				["[Starfall] Cosmic Rays"] = 35,
 				["Enemy Health I"] = 27,
 				["[Windy] Crosswind"] = 35,
 				["Boss Damage III"] = 12,
-				["[Windy] Kite Strings"] = 32,
+				["[Magical] Arcane Ward"] = 34,
 				["Explosive Deaths I"] = 19,
 				["[Starfall] Wishing Star"] = 34,
 				["Attack II"] = 35,
@@ -178,11 +133,11 @@ getgenv().Config = {
 				["Random Curses II"] = 23,
 				["Plated Enemies II"] = 17,
 				["New Path"] = 41,
-				["Range III"] = 39,
-				["Cooldown I"] = 7,
+				["Range I"] = 37,
+				["[Windy] Grounded"] = 33,
 				["[Blizzard] Hailstorm"] = 33,
 				["Explosive Deaths III"] = 21,
-				["[Windy] Grounded"] = 33,
+				["Cooldown I"] = 7,
 				["[Rainy] Rain Barrel"] = 34,
 				["Attack I"] = 34,
 				["[Stormy] Supercell"] = 35,
@@ -215,16 +170,55 @@ getgenv().Config = {
 				["Spellproof Enemies I"] = 16,
 				["[Blizzard] Bonfire"] = 35,
 				["[Magical] Arcane Storm"] = 35,
-				["[Sandstorm] Clear Skies"] = 34,
+				["Random Blessings III"] = 15,
 				["[Magical] Dispel"] = 33,
-				["Cooldown III"] = 9,
+				["Enemy Health II"] = 26,
 				["Enemy Regen II"] = 32,
 				["[Rainy] Flash Flood"] = 35,
+				["Cooldown III"] = 9,
 				["Enemy Regen III"] = 31,
-				["Random Blessings III"] = 15,
 				["[Rainy] Washout"] = 32,
-				["[Magical] Arcane Ward"] = 34,
+				["Plated Enemies III"] = 18,
 				["Resistant Enemies III"] = 18
+			}
+		},
+		["Auto Vote Start"] = true,
+		["Unit Mechanic"] = {
+			["Enlightened (Nirvana)"] = {
+				["Auto Scythe Form"] = true
+			},
+			["Sky God (Rumble)"] = {
+				["Auto Summon Storm Ark"] = true
+			},
+			["Commander"] = {
+				["Auto Buff Rotation"] = true
+			},
+			["Windsong"] = {
+				["Auto Buff Rotation"] = true
+			},
+			["Shadow Sorcerer (Ritual)"] = {
+				["Auto Ritual"] = true,
+				["Adaptation Priority"] = {
+					["Adapted Slash (Always Crit)"] = 1,
+					["Heavenly Force (Knockback)"] = 3,
+					["Divine Wings (Hits Flying)"] = 2
+				},
+				["Auto Adaptation"] = true,
+				["Auto Switch Mode"] = true
+			},
+			["Trickster (Release)"] = {
+				["Auto Ability Rotation"] = true
+			},
+			["Elfy (Sylph)"] = {
+				["Auto Buff Rotation"] = true
+			},
+			["Explosion Mage"] = {
+				["Auto Set Explosion Target"] = true,
+				["Target Mode"] = "Most Enemies"
+			},
+			["Snow Reaper (Final)"] = {
+				["Start Gauge"] = 75,
+				["Auto Gale of the Moon"] = true
 			}
 		}
 	},
@@ -236,7 +230,6 @@ getgenv().Config = {
 				["Max Health"] = true,
 				["Concrete Wall"] = true,
 				["Pumpkin Mine"] = true,
-				["Candy Bucket"] = true,
 				["Texture Gum"] = true,
 				["Gummy Ball"] = true,
 				["Sniper Tower"] = true,
